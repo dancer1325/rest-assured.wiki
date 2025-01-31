@@ -1,5 +1,7 @@
 ![REST Assured](https://github.com/jayway/rest-assured/raw/master/rest-assured-logo-green.png)
 
+Personal notes taken from [cloned original wiki](https://github.com/rest-assured/rest-assured/wiki)
+
 * [Getting Started](GettingStarted)
 * [Downloads](Downloads)
 * [Usage Guide (Main)](Usage) ([Legacy documentation](Usage_Legacy) (prior to v2.0))
@@ -9,3 +11,4 @@
 * [Snapshot dependencies](snapshot)
 * [FAQ](FAQ)
 * [Support](http://groups.google.com/group/rest-assured) (google group/mailing list)
+
